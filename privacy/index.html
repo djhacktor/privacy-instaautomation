@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!--
+  Standalone copy of src/app/privacy/page.tsx, for hosting on a domain Meta's
+  dashboard will accept (it rejects *.ts.net — ts.net is a public suffix, so
+  there is no registrable domain to verify ownership of).
+
+  Keep this in sync with src/app/privacy/page.tsx by hand; nothing generates it.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Instagram Automation</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --heading: #000000;
+        --body: #374151;
+        --muted: #6b7280;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0a0a;
+          --heading: #f3f4f6;
+          --body: #d1d5db;
+          --muted: #9ca3af;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--body);
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+      h1 {
+        color: var(--heading);
+        font-size: 1.5rem;
+        line-height: 2rem;
+        font-weight: 700;
+        margin: 0 0 1.5rem;
+      }
+      .updated {
+        font-size: 0.875rem;
+        color: var(--muted);
+        margin: 0 0 1.5rem;
+      }
+      .sections {
+        font-size: 0.875rem;
+        line-height: 1.4rem;
+      }
+      section + section {
+        margin-top: 1rem;
+      }
+      h2 {
+        color: var(--heading);
+        font-size: 1rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem;
+      }
+      p {
+        margin: 0;
+      }
+      ul {
+        list-style: disc;
+        margin: 0.25rem 0 0;
+        padding-left: 1.25rem;
+      }
+      li + li {
+        margin-top: 0.25rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: March 26, 2026</p>
+
+      <div class="sections">
+        <section>
+          <h2>Overview</h2>
+          <p>
+            This application (&quot;IG Automation&quot;) is a personal-use tool for managing
+            Instagram account automations. It is not intended for public distribution.
+          </p>
+        </section>
+
+        <section>
+          <h2>Data We Access</h2>
+          <p>This app accesses the following Instagram data via the Instagram API:</p>
+          <ul>
+            <li>Instagram username and user ID</li>
+            <li>Follower count</li>
+            <li>Comments on posts and reels</li>
+            <li>Direct messages (for automation purposes)</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How We Use Data</h2>
+          <p>
+            Data is used solely to power automated responses to comments and direct
+            messages. All data is stored locally and is not shared with any third parties.
+          </p>
+        </section>
+
+        <section>
+          <h2>Data Storage</h2>
+          <p>
+            All data is stored in a local SQLite database on the app owner&apos;s machine.
+            No data is transmitted to external servers beyond the Instagram API.
+          </p>
+        </section>
+
+        <section>
+          <h2>Data Deletion</h2>
+          <p>
+            To request deletion of your data, contact the app owner. Since this is a
+            personal-use application, all data can be deleted by removing the local database.
+          </p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>
+            For any questions regarding this privacy policy, please contact the app
+            administrator directly.
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
